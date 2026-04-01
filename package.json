@@ -5,15 +5,14 @@
   "module": "dist/index.mjs",
   "types": "dist/index.d.ts",
   "scripts": {
-    "dev": "ts-node src/index.ts",
+    "dev": "tsup src/index.ts --watch",
     "build": "tsup",
     "test": "vitest",
     "test:watch": "vitest --watch"
   },
   "devDependencies": {
-    "ts-node": "^10.9.1",
-    "typescript": "^5.1.6",
     "tsup": "^8.3.4",
+    "typescript": "^5.1.6",
     "vitest": "^1.2.2"
   }
 }

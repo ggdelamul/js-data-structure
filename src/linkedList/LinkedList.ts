@@ -10,4 +10,32 @@ export class LinkedList<T> {
     this.Tail = null;
     this.Size = 0;
   }
+  addFirst(value: T) {
+    const newNode = new Node(value);
+    if (!this.Head) {
+      this.Head = newNode;
+      this.Tail = newNode;
+    } else {
+      newNode.next = this.Head;
+      this.Head = newNode;
+    }
+    this.Size++;
+  }
+  addLast() {}
+  addAtPosition() {}
+  deleteFirst() {}
+  deleteLast() {}
+  deleteAtPosition() {}
+  hasCycle() {}
+  contains() {}
+  toString() {
+    let current = this.Head;
+    let str = "";
+    while (current) {
+      str += current.value;
+      current = current.next;
+    }
+    return str;
+  }
+  getValue() {}
 }
