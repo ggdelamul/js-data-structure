@@ -10,3 +10,23 @@ linkedList.addFirst(3);
 console.log(linkedList.toString());
 linkedList.addFirst(4);
 console.log(linkedList.toString());
+linkedList.addLast(6);
+console.log(linkedList.toString());
+linkedList.addAtPosition(5, 2);
+console.log(linkedList.toString());
+
+//delete first
+const deletedFirst = linkedList.deleteFirst();
+console.log(deletedFirst, "deletedFirst");
+console.log(linkedList.toString());
+//delete last
+const deletedLast = linkedList.deleteLast();
+console.log(deletedLast, "deletedLast");
+console.log(linkedList.toString());
+//delete at position
+const deletedAtPosition = linkedList.deleteAtPosition(2);
+console.log(deletedAtPosition, "deletedAtPosition");
+console.log(linkedList.toString());
+console.log(linkedList.contains(5));
+console.log(linkedList.contains(1));
+console.log(linkedList.contains(7));
