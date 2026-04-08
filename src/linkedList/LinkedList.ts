@@ -70,7 +70,7 @@ export class LinkedList<T> {
     }
     return deletedNode;
   }
-  deleteLast() {
+  deleteLast(): Node<T> {
     if (!this.Head) {
       throw new Error("List is empty");
     }
@@ -91,7 +91,7 @@ export class LinkedList<T> {
     this.Size--;
     return deletedNode;
   }
-  deleteAtPosition(position: number) {
+  deleteAtPosition(position: number): Node<T> | null {
     if (position < 0 || position > this.Size) {
       throw new Error("Invalid position");
     }
