@@ -1,14 +1,16 @@
 {
   "name": "js-data-structures",
   "version": "1.0.0",
+  "type": "module",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
   "types": "dist/index.d.ts",
   "scripts": {
-    "dev": "tsup src/index.ts --watch",
+    "dev": "tsup --watch",
     "build": "tsup",
-    "test": "vitest",
-    "test:watch": "vitest --watch"
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage"
   },
   "devDependencies": {
     "tsup": "^8.3.4",
